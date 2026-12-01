@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "release": "v016-parry-advanced-settings-44-bc6addc2e4d255e8",
+  "release": "v016-auto-barrage-block-reset-45-692c0401bac10b78",
   "manifest": {
-    "bytes": 119427,
-    "sha256": "c83c4f66f5a7e0c0e03d7986033c41e6fba09eb3d38f1da6358484b63d4aa954"
+    "bytes": 119429,
+    "sha256": "dce7d82601ec37ce84867f6a0ac3972d810fd45b699eb5e2edcbfd620a4b5b8c"
   }
 }
