@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "release": "v016-golda-parry-startup-43-0dc7747e810d3822",
+  "release": "v016-parry-advanced-settings-44-bc6addc2e4d255e8",
   "manifest": {
-    "bytes": 119419,
-    "sha256": "cf51bca0ad5a38e61128e84f64dc85d2baf9ae19aefbacb05915bd530c4f9dd8"
+    "bytes": 119427,
+    "sha256": "c83c4f66f5a7e0c0e03d7986033c41e6fba09eb3d38f1da6358484b63d4aa954"
   }
 }
