@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "release": "v016-hud-polish-41-6bbe8dc2099845ba",
+  "release": "v016-golda-parry-v2-42-4a779402fa3341b5",
   "manifest": {
-    "bytes": 119401,
-    "sha256": "3d1ab308542c2c8eefc011969abb7a797401201eebf4fa66252e7f3a42662eb1"
+    "bytes": 119409,
+    "sha256": "219354d6ef0a93f75ee966cd3f213efc626534524ca6d85107de336a9f1ebb4b"
   }
 }
