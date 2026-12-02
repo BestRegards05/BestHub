@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "release": "v016-auto-barrage-block-reset-45-692c0401bac10b78",
+  "release": "v016-auto-anti-counter-46-412757dfe63edd33",
   "manifest": {
-    "bytes": 119429,
-    "sha256": "dce7d82601ec37ce84867f6a0ac3972d810fd45b699eb5e2edcbfd620a4b5b8c"
+    "bytes": 119415,
+    "sha256": "98a2e6eaa6f347357fe5330c2362ada976facb960ebcbcca2d7239e59519e469"
   }
 }
