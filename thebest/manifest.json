@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "release": "v016-auto-anti-counter-46-412757dfe63edd33",
+  "release": "v016-remaining-combat-47-62e12aa41fd2218c",
   "manifest": {
-    "bytes": 119415,
-    "sha256": "98a2e6eaa6f347357fe5330c2362ada976facb960ebcbcca2d7239e59519e469"
+    "bytes": 119413,
+    "sha256": "c557881617ee22bcc3785453935428e6c97748f7760cea4904d2aebe84e0136c"
   }
 }
