@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "release": "v016-combat-integration-48-0ae836434a949bbb",
+  "release": "v016-simple-controls-49-9ae3722870fc5186",
   "manifest": {
-    "bytes": 119417,
-    "sha256": "f00ad12ab8bfcff280d4cae2c00ff4a12abdbe754aabca3541a5a6a0ee0b7609"
+    "bytes": 119411,
+    "sha256": "d92f5e44c2ee4e7cc9119fe2373f188aeb61d1b368279f9c7a5c3abeed7ccd2b"
   }
 }
