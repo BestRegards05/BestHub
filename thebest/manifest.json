@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "release": "v016-aim-runtime-50-7cccab03ecd892e1",
+  "release": "v016-combat-radius-51-954476ab5b3f0415",
   "manifest": {
-    "bytes": 119403,
-    "sha256": "db675d35fe746c50ee2f3c388b27ef06e1d74d919a67917397e47323914d545c"
+    "bytes": 119407,
+    "sha256": "2ca676ef404e825ea947d7f719fbdb6cf1127187f90590b5aa67b8fd7454354a"
   }
 }
