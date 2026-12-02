@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "release": "v016-simple-controls-49-9ae3722870fc5186",
+  "release": "v016-aim-runtime-50-7cccab03ecd892e1",
   "manifest": {
-    "bytes": 119411,
-    "sha256": "d92f5e44c2ee4e7cc9119fe2373f188aeb61d1b368279f9c7a5c3abeed7ccd2b"
+    "bytes": 119403,
+    "sha256": "db675d35fe746c50ee2f3c388b27ef06e1d74d919a67917397e47323914d545c"
   }
 }
