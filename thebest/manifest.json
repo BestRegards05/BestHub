@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "release": "v016-remaining-combat-47-62e12aa41fd2218c",
+  "release": "v016-combat-integration-48-0ae836434a949bbb",
   "manifest": {
-    "bytes": 119413,
-    "sha256": "c557881617ee22bcc3785453935428e6c97748f7760cea4904d2aebe84e0136c"
+    "bytes": 119417,
+    "sha256": "f00ad12ab8bfcff280d4cae2c00ff4a12abdbe754aabca3541a5a6a0ee0b7609"
   }
 }
