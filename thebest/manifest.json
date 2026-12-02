@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "release": "v016-combat-radius-51-954476ab5b3f0415",
+  "release": "v016-anti-duration-52-149616b59bc54a27",
   "manifest": {
     "bytes": 119407,
-    "sha256": "2ca676ef404e825ea947d7f719fbdb6cf1127187f90590b5aa67b8fd7454354a"
+    "sha256": "5e40e76a1e9a34592bbd2996adb96db840b902c0f0559541ef8e40e6426513a4"
   }
 }
