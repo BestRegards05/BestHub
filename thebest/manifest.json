@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "release": "v016-combat-ui-56-3f12ef05b3157f88",
+  "release": "v016-menu-stability-57-7f0421e805e6420d",
   "manifest": {
-    "bytes": 119399,
-    "sha256": "262628216f4c4ee4e7ab3d227dd3acbfb3cfc7573a47f65142d8a6fc05152a0a"
+    "bytes": 119409,
+    "sha256": "aff1b347f2c0f972f91069b0a4d5fdf480013f11c54127824dd1441ebe12742c"
   }
 }
