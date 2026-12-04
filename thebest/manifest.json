@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "release": "v016-anti-timing-53-ad1732c491d4eaf1",
+  "release": "v016-parry-rollback-54-5835c9ee908b2fc9",
   "manifest": {
-    "bytes": 119403,
-    "sha256": "2c7c310162315a489d636a8540a2455886bcf5587e999631cfa75f06ba8a6d8c"
+    "bytes": 119409,
+    "sha256": "8a84d686207d7c1f844f939d6dddda00c63ffdf9b6dd4ba92be718eb50ae8c6d"
   }
 }
