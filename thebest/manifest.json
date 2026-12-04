@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "release": "v016-parry-rollback-54-5835c9ee908b2fc9",
+  "release": "v016-pvp-hud-55-0e2fe342eea136f9",
   "manifest": {
-    "bytes": 119409,
-    "sha256": "8a84d686207d7c1f844f939d6dddda00c63ffdf9b6dd4ba92be718eb50ae8c6d"
+    "bytes": 119395,
+    "sha256": "95c918f08d2f1566ebdf287ec37419e665b908c248bdd822f7771d830b76c6d0"
   }
 }
