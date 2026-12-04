@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "release": "v016-pvp-hud-55-0e2fe342eea136f9",
+  "release": "v016-combat-ui-56-3f12ef05b3157f88",
   "manifest": {
-    "bytes": 119395,
-    "sha256": "95c918f08d2f1566ebdf287ec37419e665b908c248bdd822f7771d830b76c6d0"
+    "bytes": 119399,
+    "sha256": "262628216f4c4ee4e7ab3d227dd3acbfb3cfc7573a47f65142d8a6fc05152a0a"
   }
 }
