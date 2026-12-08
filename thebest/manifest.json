@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "release": "v016-menu-stability-57-7f0421e805e6420d",
+  "release": "v016-health-mobile-58-ef529dc98dd37a2d",
   "manifest": {
-    "bytes": 119409,
-    "sha256": "aff1b347f2c0f972f91069b0a4d5fdf480013f11c54127824dd1441ebe12742c"
+    "bytes": 119407,
+    "sha256": "aaff50341d9968ac58dd8efda15bfc8333975d5da8a39ef2d510d7297a998052"
   }
 }
