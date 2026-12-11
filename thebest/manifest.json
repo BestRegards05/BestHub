@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "release": "v016-health-mobile-58-ef529dc98dd37a2d",
+  "release": "v016-jjs-defense-59-1e9557aa5d4c698e",
   "manifest": {
-    "bytes": 119407,
-    "sha256": "aaff50341d9968ac58dd8efda15bfc8333975d5da8a39ef2d510d7297a998052"
+    "bytes": 119404,
+    "sha256": "7fa5d5a5ec7df8436b2ef5a8d0bb97ab038090da266087ece51c32639665b822"
   }
 }
